@@ -1,1 +1,1 @@
-Welcome to the bilanciocivico wiki!
+Benvenuti sulla repository del progetto BilancioCivico. Il codice sorgente del progetto sarà presto reso disponibile.
